@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+pandas
+odfpy
+openpyxl
+# opsional, disarankan jika Yugipedia memberi 403
+curl_cffi
